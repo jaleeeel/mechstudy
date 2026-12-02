@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "subject": "Engineering Mechanics",
+    "question_text": "A 10 N force acts perpendicular to a 2 m lever arm. What is the moment about the pivot?",
+    "option_a": "5 N·m",
+    "option_b": "12 N·m",
+    "option_c": "20 N·m",
+    "option_d": "0.2 N·m",
+    "correct_option": "C",
+    "explanation": "For a perpendicular force, M = F r = 10 × 2 = 20 N·m."
+  },
+  {
+    "id": 2,
+    "subject": "Engineering Mechanics",
+    "question_text": "A 4 kg object accelerates at 3 m/s². What is the resultant force?",
+    "option_a": "1.33 N",
+    "option_b": "7 N",
+    "option_c": "12 N",
+    "option_d": "24 N",
+    "correct_option": "C",
+    "explanation": "Newton's second law gives F = ma = 4 × 3 = 12 N."
+  },
+  {
+    "id": 3,
+    "subject": "Engineering Mechanics",
+    "question_text": "A body starts at 0 m/s and accelerates at 2 m/s² for 4 s. What is its final speed?",
+    "option_a": "2 m/s",
+    "option_b": "6 m/s",
+    "option_c": "8 m/s",
+    "option_d": "16 m/s",
+    "correct_option": "C",
+    "explanation": "Using v = u + at, v = 0 + 2 × 4 = 8 m/s."
+  },
+  {
+    "id": 4,
+    "subject": "Strength of Materials",
+    "question_text": "A 1000 N tensile force acts on an area of 100 mm². What is the normal stress?",
+    "option_a": "1 N/mm²",
+    "option_b": "10 N/mm²",
+    "option_c": "100 N/mm²",
+    "option_d": "100,000 N/mm²",
+    "correct_option": "B",
+    "explanation": "Normal stress is force divided by area: 1000 / 100 = 10 N/mm²."
+  },
+  {
+    "id": 5,
+    "subject": "Strength of Materials",
+    "question_text": "A 1 m bar elongates by 0.5 mm. What is its normal strain?",
+    "option_a": "0.0005",
+    "option_b": "0.005",
+    "option_c": "0.05",
+    "option_d": "500",
+    "correct_option": "A",
+    "explanation": "Strain = change in length / original length = 0.0005 m / 1 m = 0.0005."
+  },
+  {
+    "id": 6,
+    "subject": "Strength of Materials",
+    "question_text": "A material has stress 100 MPa and strain 0.0005. What is Young's modulus?",
+    "option_a": "0.2 GPa",
+    "option_b": "20 GPa",
+    "option_c": "200 GPa",
+    "option_d": "500 GPa",
+    "correct_option": "C",
+    "explanation": "Hooke's law gives E = stress / strain = 100 MPa / 0.0005 = 200,000 MPa = 200 GPa."
+  },
+  {
+    "id": 7,
+    "subject": "Thermodynamics",
+    "question_text": "How much heat is needed to raise 2 kg of a substance by 10 K if cₚ = 4 kJ/(kg·K)?",
+    "option_a": "8 kJ",
+    "option_b": "40 kJ",
+    "option_c": "80 kJ",
+    "option_d": "800 kJ",
+    "correct_option": "C",
+    "explanation": "Q = m cₚ ΔT = 2 × 4 × 10 = 80 kJ."
+  },
+  {
+    "id": 8,
+    "subject": "Thermodynamics",
+    "question_text": "An engine receives 500 kJ of heat and produces 150 kJ of work. What is its thermal efficiency?",
+    "option_a": "15%",
+    "option_b": "30%",
+    "option_c": "35%",
+    "option_d": "70%",
+    "correct_option": "B",
+    "explanation": "Thermal efficiency is work output divided by heat input: 150 / 500 = 0.30 = 30%."
+  },
+  {
+    "id": 9,
+    "subject": "Thermodynamics",
+    "question_text": "For a fixed mass of ideal gas at constant temperature, what happens to pressure if volume is halved?",
+    "option_a": "It is halved",
+    "option_b": "It doubles",
+    "option_c": "It is unchanged",
+    "option_d": "It becomes zero",
+    "correct_option": "B",
+    "explanation": "Boyle's law gives P V = constant at fixed temperature, so halving the volume doubles the pressure."
+  },
+  {
+    "id": 10,
+    "subject": "Fluid Mechanics",
+    "question_text": "What is the flow rate through a pipe with area 0.01 m² and average speed 3 m/s?",
+    "option_a": "0.003 m³/s",
+    "option_b": "0.03 m³/s",
+    "option_c": "0.3 m³/s",
+    "option_d": "3 m³/s",
+    "correct_option": "B",
+    "explanation": "Volumetric flow rate Q = A v = 0.01 × 3 = 0.03 m³/s."
+  },
+  {
+    "id": 11,
+    "subject": "Fluid Mechanics",
+    "question_text": "What is the gauge pressure 2 m below fresh water? Use ρ = 1000 kg/m³ and g = 9.81 m/s².",
+    "option_a": "1.96 kPa",
+    "option_b": "19.62 kPa",
+    "option_c": "196.2 kPa",
+    "option_d": "981 kPa",
+    "correct_option": "B",
+    "explanation": "Hydrostatic pressure p = ρ g h = 1000 × 9.81 × 2 = 19,620 Pa = 19.62 kPa."
+  },
+  {
+    "id": 12,
+    "subject": "Fluid Mechanics",
+    "question_text": "For steady incompressible flow in a horizontal pipe, if the fluid speed increases, what happens to its static pressure?",
+    "option_a": "It increases",
+    "option_b": "It decreases",
+    "option_c": "It is always unchanged",
+    "option_d": "It becomes atmospheric",
+    "correct_option": "B",
+    "explanation": "Bernoulli's equation at equal elevation requires a higher velocity head to be balanced by a lower static pressure."
+  }
+]
